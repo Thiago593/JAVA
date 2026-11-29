@@ -4,7 +4,7 @@ import java.util.Scanner;
 public class TesteMatriz{
 
     static int contRH, contFinanc, contAlmox = 0;
-    static int [][] matriz = new int [3][5];
+    int [][] matriz = new int [3][5];
 
     public static boolean verifyRep(int RP, int setor){
         boolean isDuplicated = false;
