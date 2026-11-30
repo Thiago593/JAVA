@@ -279,6 +279,7 @@ public class Main {
                 }
                 scanner.nextLine();
                 System.out.println("\nItem excluído com sucesso!");
+                cont[setor]--;
             }
         }
     }
